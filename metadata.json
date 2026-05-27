@@ -1,0 +1,6 @@
+{
+  "name": "DAO VoteChain",
+  "description": "A beginner-friendly decentralized DAO governance and voting platform to connect MetaMask, create proposals, and vote on-chain.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
